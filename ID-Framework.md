@@ -27,7 +27,7 @@
 * `DngBarrFort` - - ‘Dungeon Barrow Fort’ - - `MV_AC_X_DngBarrFort_Wall_01` - - Fort variant of ancient Nord ruins, complimentary to the barrow set
 * `T_Tile` - - ‘Terrain Tile’ - - `MV_AC_T_Tile_S_03_Gravel` - - fake landscape meshes. These should be used sparingly in exteriors as you cannot add vertex painting under objects placed on them, but this is less of a concern in interiors where dark ambient lighting mitigates this
 * `T_Mound` - - ‘Terrain Mound’ - - `MV_AC_T_Mound_DS2_DSGrass_04` - - Similar to cliff meshes, without a caspering backside to the mesh
-* `T_CliffTile’ - - ‘Cliff Tile’ - - `MV_AC_T_CliffTile_DS1_A_1` - - Cliffs designed to snap together using gridsnap
+* `T_CliffTile` - - ‘Cliff Tile’ - - `MV_AC_T_CliffTile_DS1_A_1` - - Cliffs designed to snap together using gridsnap
 * `T_Boulder` - - Terrain Boulder - - `MV_AC_T_Boulder_DS1_DSGrasSn_07` - - unlike regular boulders, these boulders have a layer of grass or snow on top of them.
 * `T_Bridge` - - Terrain Bridge - - `MV_AC_T_Bridge_01_DS2_DSGrass` - - Similar to rock arches in the West Gash, these should be use sparingly for effect
 
