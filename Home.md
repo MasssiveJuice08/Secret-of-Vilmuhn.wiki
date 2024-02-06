@@ -1,11 +1,15 @@
-Welcome to the Secret-of-Vilmuhn wiki!
+### Welcome to the Secret-of-Vilmuhn wiki!
 
-See Asset Usage Guidelines for explanations on the intended usage of the many custom assets added by the mod.
+This wiki serves as a guide to aid modmakers who wish use the resources packaged with `SecretofVilmuhn.esm`, or who wish to join the project.
 
-## Assets
+***
+
+## Using the Assets in This Mod:
 [Asset Usage Guidelines]()
 
 [ID Framework](https://github.com/MasssiveJuice08/Secret-of-Vilmuhn/wiki/ID-Framework)
+
+***
 
 ## Design
 [Environmental Design Philosophy]()
